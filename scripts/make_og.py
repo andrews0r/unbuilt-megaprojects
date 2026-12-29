@@ -1,4 +1,4 @@
-"""Draw docs/og.png, the 1200x630 card that link previews show. Dark card in the Applied Theory style: the wordmark, the title, one line."""
+"""Draw docs/og.png, the 1200x630 card that link previews show. Dark card: the title, one line, the address."""
 from PIL import Image, ImageDraw, ImageFont
 import pathlib
 
@@ -8,9 +8,6 @@ BG, INK, SOFT, CARDINAL, LAND = (15, 15, 15), (241, 241, 241), (170, 170, 170), 
 HELV = "/System/Library/Fonts/Helvetica.ttc"
 img = Image.new("RGB", (W, H), BG)
 d = ImageDraw.Draw(img)
-bold = ImageFont.truetype(HELV, 34, index=1)
-d.text((80, 72), "applied", font=bold, fill=INK)
-d.text((80 + d.textlength("applied", font=bold) + 3, 72), "theory.", font=bold, fill=CARDINAL)
 big = ImageFont.truetype(HELV, 92, index=1)
 d.text((80, 190), "500+ Unbuilt", font=big, fill=INK)
 d.text((80, 290), "Megaprojects", font=big, fill=INK)
