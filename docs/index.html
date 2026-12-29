@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>500+ Unbuilt Megaprojects · Applied Theory</title>
+<meta name="description" content="A searchable map and list of 500+ infrastructure, energy, industrial and scientific projects that never started or were never finished.">
+<link rel="canonical" href="https://megaprojects.appliedtheory.si/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Applied Theory"><meta property="og:title" content="500+ Unbuilt Megaprojects"><meta property="og:description" content="A searchable map and list of 500+ infrastructure, energy, industrial and scientific projects that never started or were never finished."><meta property="og:url" content="https://megaprojects.appliedtheory.si/"><meta property="og:image" content="https://megaprojects.appliedtheory.si/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="500+ Unbuilt Megaprojects"><meta name="twitter:description" content="A searchable map and list of 500+ infrastructure, energy, industrial and scientific projects that never started or were never finished."><meta name="twitter:image" content="https://megaprojects.appliedtheory.si/og.png"><meta name="twitter:site" content="@andrewsor_">
+<meta name="claude:search" content="A searchable map and list of 500+ infrastructure, energy, industrial and scientific projects that never started or were never finished.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<style>
+/* Applied Theory look: light grey, Inter, thin rules, dark red. Yellow marks only the map land and timeline bars. */
+:root{color-scheme:light;--sign:#f4f4f2;--k:#141414;--land:#ffd02b;--red:#8f1218;--bg:#fff;--ink:#141414;--soft:#5c5c58;--rule:#dcdcd8;--hit:#f7eceb;--rd:#8f1218}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:900;letter-spacing:-.015em;text-wrap:balance}h2{font-size:clamp(30px,4vw,46px)}p{margin:0}
+.band{padding:clamp(36px,5vw,72px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 18px;font-weight:800;border-radius:6px;background:var(--k);color:#fff}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style><style>
+h1,h2,h3{font-weight:600;letter-spacing:-.02em}h1{font-size:clamp(34px,4.4vw,54px);letter-spacing:-.03em}h2{font-size:clamp(26px,3vw,36px)}
+</style></head><body>
+
+<style>
+.top{background:var(--sign);color:var(--k);padding:0 max(4vw,16px) 28px}
+.bar a,.bar span{white-space:nowrap}.bar{display:flex;gap:8px 22px;align-items:center;padding:14px 0;font-weight:800}.bar span{margin-right:auto;font-size:19px}.bar a{color:inherit;text-underline-offset:4px;padding:10px 0}
+.bar a.at{font-weight:600;letter-spacing:-.02em;margin-left:-8px;margin-right:auto;text-decoration:none}.bar a.at b{color:var(--red);font-weight:600}.bar a#home{margin-right:0}
+.lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px 48px;align-items:end;padding:10px 0 22px}
+h1{font-size:clamp(36px,5.2vw,64px)}.lead p{font-size:clamp(17px,1.5vw,20px);max-width:56ch}
+.desk{display:grid;grid-template-columns:290px minmax(0,1fr);gap:28px;align-items:start}
+.find{display:grid;gap:18px}.find input{width:100%;height:50px;border:3px solid var(--k);border-radius:6px;background:#fff;color:var(--k);padding:4px 14px;font-size:17px}
+.find input::placeholder{color:#5b584c}
+fieldset{border:0;margin:0;padding:0}legend{font-weight:800;padding:0 0 4px;font-size:19px}
+#why{display:grid}#why button{display:grid;grid-template-columns:1fr auto;gap:0 8px;min-height:44px;padding:5px 8px;margin-inline:-8px;border-radius:6px;align-content:center;line-height:1.25}
+#why i{grid-column:1/-1;height:8px;background:repeating-linear-gradient(90deg,var(--k) 0 9px,transparent 9px 13px);margin-top:2px}
+#why b{font-weight:800}#why button[aria-pressed=true]{background:var(--k);color:#fff}#why [aria-pressed=true] i{background:repeating-linear-gradient(90deg,#fff 0 9px,transparent 9px 13px)}
+@media(hover:hover){#why button[aria-pressed=false]:hover{background:#ffe063}}
+.map{position:relative}.map svg{display:block;width:100%;border:3px solid var(--k);border-radius:10px;background:#f5bd00;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none}
+.map svg.z{touch-action:none;cursor:grab}
+.tool{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center}
+.seg{display:flex;border:3px solid var(--k);border-radius:6px;overflow:hidden}.seg button{min-height:44px;padding:2px 16px;font-weight:800}.seg [aria-pressed=true]{background:var(--k);color:#fff}
+.zoom{position:absolute;left:14px;bottom:14px;display:grid;gap:6px}.zoom button{width:44px;height:44px;border-radius:6px;background:var(--k);color:#fff;font-size:24px;font-weight:800;text-align:center;line-height:1}
+#shelf{border:3px solid var(--k);border-radius:10px;background:var(--land);display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 24px;padding:10px 20px 18px}#shelf[hidden]{display:none}#shelf button{padding:12px 0;border-bottom:2px dashed var(--k);line-height:1.3;font-size:16px}#shelf.so button{border-bottom-style:solid}#shelf b{display:block;font-weight:800;font-size:18px}#shelf button:hover b,#shelf .on b{color:var(--red)}#shelf p{padding:14px 0}
+.so .pj{stroke-dasharray:none}.so .pt{fill:var(--k)}
+.note{font-size:15px;margin-top:8px;min-height:1.5em}
+#n{font-weight:800}#clear{font-weight:800;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.land{fill:var(--land);stroke:#b58d00;stroke-width:1}.line{fill:none;stroke:#dcb93c;stroke-width:1}
+.pj{fill:none;stroke:var(--k);stroke-width:3.2;stroke-dasharray:8 5;stroke-linejoin:round}.pt{fill:#fff;stroke:var(--k);stroke-width:2.6}
+.on .pj{stroke:var(--red);stroke-width:5}.on .pt{fill:var(--red);stroke:#fff}
+.lb{font-weight:800;fill:var(--k);stroke:var(--land);stroke-width:4;paint-order:stroke;stroke-linejoin:round}.on .lb{fill:var(--red)}
+.land,.line,.pj,.pt{vector-effect:non-scaling-stroke}
+@media(max-width:900px){.lead{grid-template-columns:minmax(0,1fr);padding-top:2px}.desk{grid-template-columns:minmax(0,1fr);gap:20px}.map{order:-1}#why{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px}}
+@media(max-width:600px){.zoom{position:static;display:flex;margin-top:8px}}
+@media(max-width:480px){.bar{gap:2px 16px;font-size:15px}.bar .s{display:none}.top{padding-bottom:22px}.seg button{padding:2px 9px;font-size:15px;line-height:1.15}#rnd{padding:4px 12px;font-size:16px}#why{gap:4px 20px;font-size:16px}}
+</style>
+<header class="top"><div class="in">
+<nav class="bar"><a id="home" href="#">Unbuilt Megaprojects</a><a class="at" href="https://appliedtheory.si/" title="Applied Theory">applied<b>theory.</b></a><a href="#all">All projects</a><a class="s" href="#about">About the data</a></nav>
+<div class="lead"><h1>500+ Unbuilt Megaprojects</h1><p>A catalogue of ambitious infrastructure, energy, industrial and scientific projects that never started or were never finished.</p></div>
+<div class="desk">
+<div class="find"><label><span style="font-weight:800;font-size:19px">Find a place or project</span><input id="q" type="search" placeholder="Try Texas, London or wind" autocomplete="off"></label>
+<fieldset><legend>What stopped them</legend><div id="why"></div></fieldset></div>
+<div class="map"><div class="tool"><div class="seg" role="group" aria-label="Which projects"><button id="tn" aria-pressed="true">Never started (<span data-count="never">420</span>)</button><button id="ts" aria-pressed="false">Started, then stopped (<span data-count="started">82</span>)</button></div></div><div class="tool"><div class="seg" role="group" aria-label="Region"><button id="us" aria-pressed="true">United States</button><button id="eu" aria-pressed="false">Europe</button><button id="world" aria-pressed="false">Rest of world</button><button id="off" aria-pressed="false">Off the map</button></div><button class="btn" id="rnd">Surprise me</button></div>
+<div style="position:relative"><svg id="map" role="img" aria-label="Map of projects. Every project is also in the list below."></svg><div id="shelf" hidden></div><div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button></div></div>
+<p class="note"><span id="n" aria-live="polite"></span> <span id="hint">Tap a dashed line or a dot. Routes are schematic.</span> <button id="clear" hidden>Clear filters</button></p></div>
+</div></div></header>
+
+<style>
+</style>
+
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin:22px 0 10px}.ctl label{font-weight:800;font-size:16px}.ctl select{display:block;height:46px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);padding:0 12px;font-size:16px;font-weight:400;max-width:100%}
+.ctl .ck{display:flex;gap:10px;align-items:center;min-height:46px}.ck input{width:22px;height:22px;accent-color:var(--red)}
+.ax,.rw{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1.6fr) 128px;gap:0 28px;align-items:center}
+.ax{font-size:15px;color:var(--soft);padding:6px 10px;border-bottom:3px solid var(--ink)}.ax div{position:relative;height:1.4em}.ax div span{position:absolute;transform:translateX(-50%)}
+.ax b{text-align:right;font-weight:400}
+.rw{width:100%;padding:12px 10px;border-bottom:1px solid var(--rule);line-height:1.3}.rw:hover,.rw.on{background:var(--hit)}
+.rw b{display:block;font-weight:800;font-size:18px}.rw small{font-size:15px;color:var(--soft)}.rw .c{text-align:right;font-weight:800;font-size:18px}.rw .c small{display:block;font-weight:400}
+.tk{position:relative;height:30px;background:repeating-linear-gradient(90deg,var(--rule) 0 1px,transparent 1px 25%)}
+.tk i{position:absolute;top:8px;height:14px;border:2px dashed var(--ink);background:var(--sign);min-width:6px}.tk em{position:absolute;top:4px;font-style:normal;font-size:15px;color:var(--soft);line-height:22px;white-space:nowrap}
+#none{padding:36px 10px;font-size:19px}
+@media(max-width:720px){.ax{display:none}.rw{grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;border-top:0}.rw .tk{grid-column:1/-1;grid-row:2;height:24px}.tk i{top:5px}.tk em{top:1px}#rows{border-top:3px solid var(--ink)}}
+</style>
+<section class="band" id="all"><div class="in"><h2>All projects, and how long they lingered</h2>
+<div class="ctl"><label>Sort by<select id="sort"><option value="cost">Highest cost</option><option value="long">Longest wait</option><option value="new">Most recently stopped</option><option value="az">Name</option></select></label><label>Type<select id="sec"></select></label><label>Status<select id="stg"></select></label><label class="ck"><input type="checkbox" id="big">$1bn and up</label><label class="ck"><input type="checkbox" id="chk">Reviewed source only</label></div>
+<div class="ax"><span>Project</span><div id="axis"></div><b>Estimated cost</b></div><div id="rows"></div></div></section>
+
+<style>
+#about{background:var(--sign);color:var(--k)}#about{padding:28px max(4vw,16px) 32px}#about h2{font-size:22px}#about dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 36px;margin-top:12px;font-size:15px;line-height:1.45}#about dt{font-weight:800}#about dd{margin:2px 0 0}
+footer{background:var(--k);color:#fff;padding:26px max(4vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}footer a{color:#fff}
+@media(max-width:800px){#about dl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="in"><h2>About the data</h2><dl><div><dt>Scope</dt><dd><span data-count="total">502</span> projects worldwide, mostly in the US and Europe. Most were planned at $500 million or more. <span data-count="never">420</span> never reached main construction and <span data-count="started">82</span> stopped after work began.</dd></div><div><dt>Status</dt><dd><span data-count="documented">84</span> are documented as abandoned before construction. The others are reported cancelled, on hold, replaced, concept only, partly built or still possible.</dd></div><div><dt>Sources</dt><dd><span data-count="reviewed">181</span> projects have a reviewed source. The other <span data-count="unreviewed">321</span> are marked “Not checked yet” and their details are provisional. Some descriptions and end years come from general knowledge.</dd></div><div><dt>Costs</dt><dd>Estimates as quoted at the time, not adjusted for inflation. No estimate was found for <span data-count="nocost">150</span> projects. Dollar conversions use rounded recent rates.</dd></div></dl></div></section>
+<footer><div class="in"><span>Unbuilt Megaprojects, December 2026 · <a href="https://appliedtheory.si/">Part of Applied Theory</a></span><span>Created by <a href="https://x.com/andrewsor_" rel="noopener">@andrewsor_</a> · Outlines from Natural Earth and the US Census Bureau</span></div></footer>
+
+<style>
+#d{position:fixed;z-index:5;right:0;top:0;bottom:0;width:min(440px,100%);background:var(--bg);color:var(--ink);border-left:6px solid var(--k);box-shadow:0 0 0 1px var(--rule);overflow:auto;overscroll-behavior:contain;padding:0 26px 28px;visibility:hidden;transform:translateX(100%);transition:transform .22s ease,visibility .22s}
+#d.o{visibility:visible;transform:none}
+.hd{position:sticky;top:0;background:var(--bg);display:flex;gap:8px;justify-content:flex-end;padding:14px 0 10px;z-index:1}.hd .btn{padding:4px 14px;background:var(--sign);color:var(--k)}.hd .btn:first-child{margin-right:auto}
+#d h2{font-size:32px;outline:0}#d .pl{color:var(--soft);margin:6px 0 14px}#d .w{font-size:19px;line-height:1.4}
+#d dl{margin:20px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 20px;border-block:3px solid var(--ink);padding:16px 0}#d dt{font-size:15px;color:var(--soft)}#d dd{margin:0;font-weight:800;font-size:20px;line-height:1.2}#d dd small{display:block;font-weight:400;font-size:15px;color:var(--soft);margin-top:2px}
+.pr{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:8px 0 6px}.pr i{height:12px;border:2px dashed var(--soft)}.pr i.y{background:var(--sign);border:2px solid var(--k)}
+#d h3{font-size:19px;margin:22px 0 6px}#d a{color:var(--rd);font-weight:800;overflow-wrap:anywhere}.un{background:var(--hit);padding:12px 14px;border-radius:6px;margin-top:22px}
+.lk{display:block;width:100%;padding:10px 0;border-bottom:1px solid var(--rule);min-height:44px;font-weight:600}.lk:hover{color:var(--rd)}
+@media(max-width:700px){#d{top:auto;height:58dvh;width:100%;border-left:0;border-top:6px solid var(--k);padding-inline:18px;transform:translateY(100%)}}
+/* thin-line theme, placed last so it wins */
+.bar{font-weight:600}.top{border-bottom:1px solid var(--rule)}
+.btn,.seg button,legend,#why b,.ctl label,.rw b,.rw .c,.lb,#d dd,#d a,#shelf b,#about dt{font-weight:600}
+.btn,.seg,.find input,.zoom button,.ctl select,.un{border-radius:4px}.seg,.find input,.ctl select{border:1px solid var(--k)}
+.map svg,#shelf{border:1px solid #b9b9b4;border-radius:4px;background:#e4e6e6}#shelf{background:#fff}#shelf button{border-bottom-width:1px;border-color:#b9b9b4}
+.land{stroke:#c79a00}.line{stroke:#d9a900}.pj{stroke-width:2.4}.pt{stroke-width:2}.on .pj{stroke-width:4}
+.lb{stroke:#fff;stroke-opacity:.72}.on .lb{stroke-opacity:1}
+#why i{height:3px;background:var(--red)}#why [aria-pressed=true] i{background:#fff}#why button[aria-pressed=false]:hover{background:#e9e9e6}
+.tk i{border-width:1px;background:var(--land)}#rows{border-width:1px}.ax{border-width:1px}
+.hd .btn{background:var(--k);color:#fff}#d{border-width:1px}#d dl{border-block-width:1px}.pr i{height:8px;border-width:1px}.pr i.y{background:var(--red);border:1px solid var(--red)}
+#about{border-top:1px solid var(--rule)}#about h2{font-size:20px}footer{background:var(--sign);color:var(--soft);border-top:1px solid var(--rule);font-size:15px}
+.more{margin:32px -26px -28px;padding:20px 26px 28px;background:var(--sign);border-top:1px solid var(--rule)}#d .more h3{margin:0 0 12px;font-size:17px}
+@media(max-width:700px){.more{margin-inline:-18px;padding-inline:18px}}
+.more .lk{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:11px 14px;margin-bottom:6px;background:#fff;border:1px solid var(--rule);border-radius:4px;line-height:1.3}.more .lk:hover{border-color:var(--red);color:inherit}
+.more .lk b{display:block;font-weight:600;font-size:16px}.more .lk small{display:block;font-weight:400;font-size:14px;color:var(--soft)}.more .lk em{font-style:normal;font-weight:600;font-size:15px;white-space:nowrap}.more .btn{margin-top:8px;font-size:16px}
+.bar #home{margin-right:auto;font-size:19px;text-decoration:none}.bar #home:hover{color:var(--red)}
+@media(min-width:1001px){#about dl{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 32px}}@media(min-width:801px) and (max-width:1000px){#about dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<aside id="d" aria-label="Project details"></aside>
+
+<script src="geo.js"></script><script src="data.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const WHY={financing_demand:'No money or demand',cost_overrun:'Cost or weak returns',political_veto:'Politics',permitting_enviro:'Permits and environment',technical_obsolescence:'Unproven technology',geopolitical_shift:'Geopolitics',other:'Other or unclear'};
+const ST=['Idea or early deal','Studied or planned','In design or review','Approved, funded or under contract','Work began before it stopped'],SEC={move:'Rail, road and bridges',energy:'Energy',city:'Cities and buildings',air:'Airports and aircraft',space:'Space',water:'Water',fab:'Factories and chips',tech:'Technology and telecom',sci:'Big science',med:'Medicine',clim:'Climate'};
+const EV={gone:'Abandoned before construction',said:'Reported cancelled',repl:'Replaced by another plan',hold:'On hold',idea:'Concept only',live:'May still go ahead',part:'Work began'};
+const LATER={'baltimore-red-line':'Relaunched in 2023. No construction by October 2026.','messina-bridge':'The plan is back, at €13.5bn, with works now pointing to 2027.','texas-central':'Private investors say they are carrying on without federal money.','columbia-river-crossing':'A successor bridge programme is under way.'};
+const Y0=1990,Y1=2027,pc=y=>Math.max(0,(y-Y0)/(Y1-Y0)*100),sy={USD:'$',GBP:'£',EUR:'€',CHF:'CHF ',CAD:'C$',AUD:'A$',NZD:'NZ$'};
+const m=(v,s)=>s+(v>=1000?(v/1000).toLocaleString('en-US',{maximumFractionDigits:v<100000?1:0})+'bn':v+'m');
+const cost=p=>p.c?(p.lb?'At least ':'')+m(p.c,sy[p.cur]||p.cur+' '):'Not found',yrs=p=>p.a&&p.z?p.z-p.a:null;
+const S={t:'n',r:'us',why:null,q:'',sec:'',stg:'',chk:false,big:false,sort:'cost',sel:null};let V={x:0,y:0,k:1},last=null,fromList=false;const sv=$('map');
+const by=(a,b)=>(b.u||0)-(a.u||0),ranked=[...PROJECTS].sort(by);
+PROJECTS.forEach(p=>p.f=[p.n,p.p,p.w,SEC[p.s],{us:'united states usa america',eu:'europe',world:'world',off:''}[p.r]].join(' ').toLowerCase());
+const okx=(p,skip)=>(skip=='why'||!S.why||p.k==S.why)&&(!S.q||S.q.split(/\s+/).every(w=>p.f.includes(w)))&&(!S.sec||p.s==S.sec)&&(!S.stg||p.e==S.stg)&&(!S.chk||p.src)&&(!S.big||p.u>=1000),ok=(p,skip)=>p.t==S.t&&okx(p,skip);
+
+function shelf(){const L=ranked.filter(p=>p.r=='off'&&ok(p)),s=$('shelf');s.className=S.t=='s'?'so':'';
+  s.innerHTML=L.map(p=>`<button data-id="${p.id}" class="${p.id==S.sel?'on':''}"><b>${E(p.n)}</b>${E(p.p)}</button>`).join('')||'<p>Nothing here matches these filters.</p>'}
+function map(){
+  const O=S.r=='off';$('shelf').hidden=!O;sv.style.display=O?'none':'';document.querySelector('.zoom').style.display=O?'none':'';if(O)return shelf();
+  const v=$('map'),G=GEO[S.r],w=v.clientWidth;if(!w)return;
+  const px=1000/w/V.k,vw=1000/V.k,vh=G.h/V.k;V.x=Math.min(Math.max(V.x,0),1000-vw);V.y=Math.min(Math.max(V.y,0),G.h-vh);
+  v.setAttribute('viewBox',[V.x,V.y,vw,vh]);v.classList.toggle('z',V.k>1);v.classList.toggle('so',S.t=='s');
+  const L=ranked.filter(p=>p.r==S.r&&ok(p));L.sort((a,b)=>(a.id==S.sel)-(b.id==S.sel));
+  const fs=w<500?13:15,ch=fs*.56,bx=[],lab={};
+  const pts=L.flatMap(p=>p.g.flat().map(c=>[(c[0]-V.x)/px,(c[1]-V.y)/px]));
+  for(const p of [...L].sort((a,b)=>(b.id==S.sel)-(a.id==S.sel)||by(a,b))){
+    const g=p.g[0],c=g[g.length>2?g.length>>1:0],X=(c[0]-V.x)/px,Y=(c[1]-V.y)/px,W=p.n.length*ch+6;
+    for(const [dx,dy] of [[11,5],[-11-W,5],[-W/2,-13],[-W/2,24]]){const b=[X+dx,Y+dy-fs,X+dx+W,Y+dy+4];
+      if(b[0]<6||b[2]>w-6||b[1]<6||b[3]>w*G.h/1000-6||(b[0]<66&&b[3]>w*G.h/1000-112))continue;
+      if(bx.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;
+      if(p.id!=S.sel&&pts.some(q=>q[0]>b[0]-6&&q[0]<b[2]+4&&q[1]>b[1]-3&&q[1]<b[3]+3))continue;
+      bx.push(b);lab[p.id]=[V.x+(X+dx)*px,V.y+(Y+dy)*px];break}}
+  const r=(w<500?4.5:6)*px;
+  v.innerHTML=`<path class="land" d="${G.land}"/><path class="line" d="${G.line}"/>`+L.map(p=>`<g class="${p.id==S.sel?'on':''}">${p.g.map(l=>(l.length>1?`<polyline class="pj" points="${l.map(c=>c.join()).join(' ')}"/>`:'')+[l[0],l[l.length-1]].map(c=>`<circle class="pt" cx="${c[0]}" cy="${c[1]}" r="${p.id==S.sel?r*1.35:r}"/>`).join('')).join('')}</g>`).join('')+L.filter(p=>lab[p.id]).map(p=>`<g class="${p.id==S.sel?'on':''}"><text class="lb" x="${lab[p.id][0]}" y="${lab[p.id][1]}" font-size="${fs*px}" style="stroke-width:${4*px}">${E(p.n)}</text></g>`).join('');
+}
+function why(){
+  const A=PROJECTS.filter(p=>ok(p,'why')),ks=Object.keys(WHY),n=k=>A.filter(p=>p.k==k).length,mx=Math.max(1,...ks.map(n));
+  $('why').innerHTML=ks.map(k=>`<button data-k="${k}" aria-pressed="${S.why==k}"><span>${WHY[k]}</span><b>${n(k)}</b><i style="width:${n(k)/mx*100}%"></i></button>`).join('')}
+function list(){
+  const L=PROJECTS.filter(p=>ok(p)),f={cost:by,long:(a,b)=>(yrs(b)??-1)-(yrs(a)??-1),new:(a,b)=>(b.z||0)-(a.z||0)||by(a,b),az:(a,b)=>a.n.localeCompare(b.n)}[S.sort];L.sort(f);
+  $('rows').innerHTML=L.map(p=>{const a=p.a||null,z=p.z||null;let bar;
+    if(a&&z){const l=pc(a),r=pc(z),y=z-a,t=(a<Y0?`from ${a}, `:'')+(y?`${y} ${y==1?'year':'years'}`:'under a year');bar=`<i style="left:${l}%;width:${r-l}%"></i><em style="${r>66?`right:${100-l+1.5}%`:`left:${r+2.5}%`}">${a<Y0?'':t}</em>`;if(a<Y0)bar=`<i style="left:0;width:${r}%"></i><em style="left:${r+2.5}%">${t}</em>`}
+    else bar=`<em style="left:0">${a?`Proposed ${a}, no end date`:z?`Stopped ${z}, start year not found`:'Dates not found'}</em>`;
+    return `<button class="rw${p.id==S.sel?' on':''}" data-id="${p.id}"><span><b>${E(p.n)}</b><small>${E(p.p)}</small></span><span class="tk">${bar}</span><span class="c">${cost(p)}<small>${WHY[p.k]}</small></span></button>`}).join('')||'<p id="none">No project matches. Clear a filter or try a wider place name, such as a state or country.</p>';
+  const o=L.filter(p=>p.r==S.r).length,F=S.why||S.q||S.sec||S.stg!==''||S.chk||S.big,e=F?PROJECTS.filter(p=>p.t!=S.t&&okx(p)).length:0,W={us:'in the US',eu:'in Europe',world:'in the rest of the world',off:'off the map'};
+  $('n').textContent=`${o} ${W[S.r]}.`+(F?' '+['us','eu','world','off'].filter(r=>r!=S.r).map(r=>`${L.filter(p=>p.r==r).length} ${W[r]}`).join(', ')+'.'+(e?` ${e} more ${S.t=='n'?'started, then stopped':'never started'}.`:''):'');
+  $('hint').textContent=S.r=='off'?'Projects in space, or with no single place to pin.':S.t=='n'?'Tap a dashed line or a dot. Routes are schematic.':'Solid lines mean work began. Routes are schematic.';$('clear').hidden=!F}
+function seg(){for(const r of['us','eu','world','off'])$(r).setAttribute('aria-pressed',S.r==r);$('tn').setAttribute('aria-pressed',S.t=='n');$('ts').setAttribute('aria-pressed',S.t=='s')}
+function all(){why();list();map()}
+function region(r){if(S.r!=r){S.r=r;V={x:0,y:0,k:1}}seg()}
+function show(id){
+  const p=PROJECTS.find(p=>p.id==id),d=$('d');if(!p)return hide();
+  if(!d.classList.contains('o'))last=document.activeElement;
+  S.sel=id;S.t=p.t;region(p.r);
+  if(!ok(p))reset();
+  const y=yrs(p),sib=ranked.filter(o=>o.t==p.t&&o.k==p.k&&o.id!=id).slice(0,4),end={cancelled:'Cancelled',stalled:'Stalled',cut:'Cut back',halted:'Halted',stopped:'Stopped',rejected:'Rejected',withdrawn:'Withdrawn',blocked:'Blocked',replaced:'Replaced',concept:'Last studied'}[p.x]||'Ended';
+  d.innerHTML=`<div class="hd"><button class="btn" id="nx">Surprise me</button><button class="btn" id="x">Close</button></div><h2 tabindex="-1" id="dt">${E(p.n)}</h2><p class="pl">${E(p.p)}</p><p class="w">${E(p.w)}</p>
+<dl><div><dt>Estimated cost</dt><dd>${cost(p)}${p.c&&p.cur!='USD'?`<small>about ${m(p.u,'$')}</small>`:''}</dd></div><div><dt>${end}</dt><dd>${p.z||'No clear date'}${p.a?`<small>proposed ${p.a}${y?`, ${y} ${y==1?'year':'years'} earlier`:''}</small>`:''}</dd></div><div style="grid-column:1/-1"><dt>How far it got</dt><dd><div class="pr">${ST.slice(0,4).map((_,i)=>`<i class="${i<=p.st?'y':''}"></i>`).join('')}</div>${ST[p.st]}</dd></div><div style="grid-column:1/-1"><dt>Status</dt><dd>${EV[p.e]}</dd></div><div style="grid-column:1/-1"><dt>Main thing that stopped it</dt><dd>${WHY[p.k]}</dd></div></dl>
+${p.h?`<h3>What happened</h3><p>${E(p.h)}</p>`:''}${LATER[id]?`<h3>Since then</h3><p>${LATER[id]}</p>`:''}
+${p.src?`<h3>Source</h3><p><a href="${E(p.src)}" target="_blank" rel="noopener">${E(new URL(p.src).hostname.replace(/^www\./,''))}</a></p>`:`<p class="un"><b>Not checked yet.</b> Treat the cost, dates, status and cause as provisional.${p.ld?` Unreviewed link: <a href="${E(p.ld)}" target="_blank" rel="noopener">${E(new URL(p.ld).hostname.replace(/^www\./,''))}</a>`:''}</p>`}
+${sib.length?`<section class="more"><h3>Same cause: ${WHY[p.k].toLowerCase()}</h3>${sib.map(o=>`<button class="lk" data-id="${o.id}"><span><b>${E(o.n)}</b><small>${E(o.p)}</small></span><em>${cost(o)=='Not found'?'':cost(o)}</em></button>`).join('')}<button class="btn" data-all="${p.k}">See all ${PROJECTS.filter(o=>o.t==p.t&&o.k==p.k).length}</button></section>`:''}`;
+  d.classList.add('o');d.scrollTop=0;
+  if(p.r!='off'){const c=p.g.flat(),w=$('map').clientWidth,ext=Math.max(...[0,1].map(i=>Math.max(...c.map(q=>q[i]))-Math.min(...c.map(q=>q[i]))));
+  if(V.k>1||ext<60){V.k=(ext<25?2.6:ext<120?2:1)*(p.r=='world'?2:1);const mid=i=>(Math.max(...c.map(q=>q[i]))+Math.min(...c.map(q=>q[i])))/2,cov=innerWidth>1000&&innerWidth<1700?.22:0;V.x=mid(0)-1000/V.k/2+1000/V.k*cov;V.y=mid(1)-GEO[p.r].h/V.k/2}}
+  all();$('dt').focus({preventScroll:true});if(innerWidth<=700&&!fromList)sv.scrollIntoView({block:'start'});fromList=false}
+function hide(){if(!S.sel)return;S.sel=null;$('d').classList.remove('o');V={x:0,y:0,k:1};all();if(last&&last.isConnected)last.focus({preventScroll:true})}
+const go=id=>{if(location.hash=='#'+id)show(id);else location.hash=id};
+const close=()=>{hide();history.replaceState(null,'',location.pathname+location.search)};
+function route(){const h=location.hash.slice(1);if(PROJECTS.some(p=>p.id==h))show(h);else hide()}
+function reset(){Object.assign(S,{why:null,q:'',sec:'',stg:'',chk:false,big:false});$('q').value='';$('sec').value='';$('stg').value='';$('chk').checked=$('big').checked=false}
+const rnd=()=>{const A=PROJECTS.filter(p=>p.id!=S.sel&&ok(p)),B=A.length?A:PROJECTS;go(B[Math.random()*B.length|0].id)};
+
+$('sec').innerHTML='<option value="">All types</option>'+Object.entries(SEC).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+$('stg').innerHTML='<option value="">Any</option>'+Object.entries(EV).map(([k,s])=>`<option value="${k}">${s}</option>`).join('');
+$('axis').innerHTML=[1990,2000,2010,2020].map(y=>`<span style="left:${pc(y)}%">${y}</span>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.id){fromList=!!b.closest('#rows');go(b.dataset.id)}
+  else if(b.dataset.all){const k=b.dataset.all;close();reset();S.why=k;all();$('all').scrollIntoView()}
+  else if(b.dataset.k){S.why=S.why==b.dataset.k?null:b.dataset.k;const k=b.dataset.k;all();document.querySelector(`[data-k=${k}]`).focus({preventScroll:true})}
+  else if(b.id=='nx'||b.id=='rnd')rnd();else if(b.id=='x')close();
+  else if(b.id=='clear'){reset();all()}});
+for(const t of['n','s'])$('t'+t).onclick=()=>{if(S.sel)close();S.t=t;S.stg='';$('stg').value='';seg();all()};
+for(const r of['us','eu','world','off'])$(r).onclick=()=>{if(S.sel)close();region(r);all()};
+$('q').oninput=e=>{S.q=e.target.value.trim().toLowerCase();let A=PROJECTS.filter(p=>ok(p));if(!A.length){const B=PROJECTS.filter(p=>okx(p));if(B.length){S.t=B[0].t;A=B;seg()}}if(A.length&&!A.some(p=>p.r==S.r))region(A[0].r);all()};
+$('sort').onchange=e=>{S.sort=e.target.value;list()};$('sec').onchange=e=>{S.sec=e.target.value;all()};$('stg').onchange=e=>{S.stg=e.target.value;if(S.stg){const B=PROJECTS.filter(p=>okx(p));if(B.length&&!B.some(p=>p.t==S.t)){S.t=B[0].t;seg()}}all()};$('chk').onchange=e=>{S.chk=e.target.checked;all()};$('big').onchange=e=>{S.big=e.target.checked;all()};
+$('home').onclick=e=>{e.preventDefault();if(S.sel)close();reset();S.t='n';S.sort=$('sort').value='cost';S.r='';region('us');all();scrollTo({top:0})};
+addEventListener('keydown',e=>{if(e.key=='Escape'&&S.sel)close()});addEventListener('hashchange',route);
+
+/* Map: nearest project to the tap opens; drag pans and pinch zooms once zoomed in. */
+const P=new Map();let mv=0,pin=0;
+const zoom=(f,cx,cy)=>{const k=Math.min(S.r=='world'?12:6,Math.max(1,V.k*f)),h=GEO[S.r].h;cx??=.5;cy??=.5;V.x+=1000*cx*(1/V.k-1/k);V.y+=h*cy*(1/V.k-1/k);V.k=k;map()};
+$('zi').onclick=()=>zoom(1.7);$('zo').onclick=()=>zoom(1/1.7);
+sv.onpointerdown=e=>{P.set(e.pointerId,[e.clientX,e.clientY]);if(P.size==1)mv=0;if(V.k>1)sv.setPointerCapture(e.pointerId)};
+sv.onpointermove=e=>{const o=P.get(e.pointerId);if(!o)return;const dx=e.clientX-o[0],dy=e.clientY-o[1],b=sv.getBoundingClientRect();mv+=Math.abs(dx)+Math.abs(dy);P.set(e.pointerId,[e.clientX,e.clientY]);
+  if(P.size==2){const [a,c]=[...P.values()],D=Math.hypot(a[0]-c[0],a[1]-c[1]);if(pin)zoom(D/pin,((a[0]+c[0])/2-b.left)/b.width,((a[1]+c[1])/2-b.top)/b.height);pin=D}
+  else if(V.k>1){V.x-=dx/b.width*1000/V.k;V.y-=dy/b.width*1000/V.k;map()}};
+sv.onpointerup=sv.onpointercancel=e=>{P.delete(e.pointerId);pin=0};
+sv.onclick=e=>{if(mv>8)return;const b=sv.getBoundingClientRect(),s=1000/b.width/V.k,x=V.x+(e.clientX-b.left)*s,y=V.y+(e.clientY-b.top)*s;let best=null,bd=30*s;
+  for(const p of PROJECTS){if(p.r!=S.r||!ok(p))continue;for(const l of p.g)for(let i=0;i<l.length;i++){const a=l[i],c=l[i+1]||a,u=c[0]-a[0],w=c[1]-a[1],n=u*u+w*w,t=n?Math.max(0,Math.min(1,((x-a[0])*u+(y-a[1])*w)/n)):0,D=Math.hypot(x-a[0]-t*u,y-a[1]-t*w);if(D<bd){bd=D;best=p}}}
+  if(best)go(best.id)};
+$('shelf').hidden=true;const ro=new ResizeObserver(map);ro.observe(document.querySelector('.map'));
+sv.setAttribute('viewBox','0 0 1000 '+GEO.us.h);all();route();
+}
+</script><script src="/analytics.js" defer></script>
+</body></html>

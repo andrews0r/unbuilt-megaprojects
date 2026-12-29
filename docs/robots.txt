@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://megaprojects.appliedtheory.si/sitemap.xml
